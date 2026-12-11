@@ -1,6 +1,6 @@
 # Hi, I'm Arvind 👋
 
-Customer-facing software engineer at a big tech company, with a range of personal projects on the side.
+Partner engineer at a big tech company, and technical by background: I've been a software engineer, support engineer, technical architect and technical manager. Personal projects on the side.
 
 I took a break from personal projects for a while. I'm back at them in the vibe-coding era, building small things quickly and seeing what sticks.
 
