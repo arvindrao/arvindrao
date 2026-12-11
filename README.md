@@ -4,6 +4,14 @@ Partner engineer at a big tech company, and technical by background: I've been a
 
 I took a break from personal projects for a while. I'm back at them in the vibe-coding era, building small things quickly and seeing what sticks.
 
+## 💼 Career
+
+- Partner engineer at Google, 2018–present
+- Freelance technical consultant, 2015–2018
+- Thoughtfocus, 2012–2015
+- CLSA, 2008–2011
+- Sapient, 2003–2008
+
 ## 🔭 Projects
 
 | Project | What it is | Status |
