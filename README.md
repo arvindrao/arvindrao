@@ -15,7 +15,8 @@ I took a break from personal projects for a while. I'm back at them in the vibe-
 
 ## ✍️ Writing
 
-- [Tchnq](https://tchnq.wordpress.com/): technology notes and a learning log. Latest: [Binky TV, a TV that doesn't let you choose](https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/).
+- [Tchnq](https://tchnq.wordpress.com/): technology notes and a learning log.
+- Old blog (defunct): [bytesrao.blogspot.com](https://bytesrao.blogspot.com/)
 - [Globetrekking](https://globetrekkingtales.wordpress.com/): travel writing and photo albums.
 
 ## 📫 Links
