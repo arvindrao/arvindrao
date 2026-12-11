@@ -1,0 +1,25 @@
+# Hi, I'm Arvind 👋
+
+Customer-facing software engineer at a big tech company, with a range of personal projects on the side.
+
+I took a break from personal projects for a while. I'm back at them in the vibe-coding era, building small things quickly and seeing what sticks.
+
+## 🔭 Projects
+
+| Project | What it is | Status |
+|---|---|---|
+| [Rust LLM inference engine](https://arvindrao.github.io/projects/inference-engine.md) | A from-scratch LLM inference engine in Rust. A weekend project to learn the whole stack. | In progress |
+| Binky TV | A TV that doesn't let you choose. An Android TV app with a fixed daily lineup of approved episodes. Write-up on the blog. | Personal, unpublished |
+| [tradinghyp](https://github.com/arvindrao/tradinghyp) | Day-trading simulator with market data and news, built in JavaScript. | Archive |
+| [arvindrao.github.io](https://github.com/arvindrao/arvindrao.github.io) | This portfolio. Its agent-facing index is at [llms.txt](https://arvindrao.github.io/llms.txt). | Live |
+
+## ✍️ Writing
+
+- [Tchnq](https://tchnq.wordpress.com/): technology notes and a learning log. Latest: [Binky TV, a TV that doesn't let you choose](https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/).
+- [Globetrekking](https://globetrekkingtales.wordpress.com/): travel writing and photo albums.
+
+## 📫 Links
+
+- Site: [arvindrao.github.io](https://arvindrao.github.io/)
+- Agent index: [llms.txt](https://arvindrao.github.io/llms.txt) · [agent card](https://arvindrao.github.io/.well-known/agent-card.json)
+- LinkedIn: [linkedin.com/in/arvrao](https://www.linkedin.com/in/arvrao)
